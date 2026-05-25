@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto de Extensão - Grupo Escoteiro 52º Henrique Castriciano</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-campground"></i> Escoteiros 52º RN
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#historia">História</a></li>
+                    <li><a href="#dados">Dados e Estatísticas</a></li>
+                    <li><a href="#membros">Membros</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>52º Grupo Escoteiro Henrique Castriciano</h1>
+            <p>Construindo cidadãos ativos, conscientes e preparados para o futuro através do lazer e do contato com a natureza.</p>
+            <a href="#dados" class="btn-primary">Ver Impacto do Projeto</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container section">
+        <div class="main-info grid-2">
+            <div>
+                <h2><i class="fa-solid fa-circle-info text-green"></i> Introdução ao Projeto</h2>
+                <p>O Movimento Escoteiro é um espaço dinâmico e envolvendo focado no desenvolvimento de jovens com o apoio de voluntários adultos. O foco está em encorajar o protagonismo juvenil, o envolvimento comunitário e a formação de lideranças conscientes e sustentáveis.</p>
+                <div class="reunioes-box">
+                    <p><strong><i class="fa-regular fa-calendar-days"></i> Reuniões:</strong> Todos os sábados, das 14:00 às 17:00.</p>
+                    <p><strong><i class="fa-solid fa-location-dot"></i> Local:</strong> Instituição de Aprendizagem Noilde Ramalho.</p>
+                </div>
+            </div>
+            <div class="objetivos-card">
+                <h3><i class="fa-solid fa-bullseye"></i> Nosso Objetivo</h3>
+                <p>Baseado na Lei e Promessa Escoteira, o projeto visa a formação de cidadãos autônomos, solidários e responsáveis. Acreditamos que pequenas ações locais geram grandes impactos globais para uma sociedade mais justa.</p>
+                <p>As atividades cobrem 6 áreas essenciais de desenvolvimento:</p>
+                <ul class="areas-list">
+                    <li><i class="fa-solid fa-heart-pulse"></i> Físico</li>
+                    <li><i class="fa-solid fa-brain"></i> Intelectual</li>
+                    <li><i class="fa-solid fa-users"></i> Social</li>
+                    <li><i class="fa-solid fa-dove"></i> Espiritual</li>
+                    <li><i class="fa-solid fa-face-smile"></i> Afetivo</li>
+                    <li><i class="fa-solid fa-award"></i> Caráter</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="historia" class="bg-light section">
+        <div class="container grid-2">
+            <div>
+                <h2><i class="fa-solid fa-book-open text-blue"></i> O Patrono & O Grupo</h2>
+                <h3>Henrique Castriciano de Souza</h3>
+                <p>Poeta, intelectual, jornalista e político de destaque no Rio Grande do Norte, Henrique Castriciano foi vice-governador do estado por 10 anos. Fundador da Escola Doméstica de Natal, ele deixou um legado inestimável na educação potiguar.</p>
+                <h3>Fundação do 52º Grupo</h3>
+                <p>Nascido de um sonho da Profa. Noilde Ramalho em parceria com o Monsenhor João Penha Filho, o grupo foi fundado oficialmente em <strong>01 de novembro de 1997</strong> no Colégio Henrique Castriciano. Começou com 10 aspirantes e hoje conta com uma comunidade sólida e condecorada nacionalmente pela UEB.</p>
+            </div>
+            <div class="flex-center">
+                <blockquote class="medal-quote">
+                    <p><i class="fa-solid fa-medal text-gold"></i> Em 2006, Henrique Castriciano recebeu <em>pós-morte</em> a Medalha de São Jorge. Na mesma ocasião, a Profa. Noilde Ramalho foi agraciada com a Medalha de Gratidão Grau Ouro.</p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="dados" class="container section">
+        <div class="text-center">
+            <h2><i class="fa-solid fa-chart-pie text-green"></i> Impacto, Qualidade de Vida e Lazer</h2>
+            <p>Resultados obtidos através de questionário aplicado a <strong>98 membros</strong> do grupo.</p>
+        </div>
+
+        <div class="grid-3 dashboard-cards">
+            <div class="card card-green">
+                <h3>100%</h3>
+                <p>Indicariam o escotismo para outras pessoas.</p>
+            </div>
+            <div class="card card-blue">
+                <h3>100%</h3>
+                <p>Se sentem mais relaxados com atividades ao ar livre.</p>
+            </div>
+            <div class="card card-gold">
+                <h3>98%</h3>
+                <p>Acha que o movimento ajudou a ser mais sociável (96 de 98).</p>
+            </div>
+        </div>
+
+        <div class="grid-2 chart-container-grid">
+            <div class="chart-box">
+                <h4>Frequência e Bem-estar nas Reuniões</h4>
+                <canvas id="chartFrequenciaEstresse"></canvas>
+            </div>
+            <div class="chart-box">
+                <h4>Preferência de Atividades dos Membros</h4>
+                <canvas id="chartAtividades"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <section id="membros" class="bg-dark text-light section">
+        <div class="container text-center">
+            <h2><i class="fa-solid fa-users-viewfinder"></i> Distribuição Atual do Grupo</h2>
+            <p>O grupo conta atualmente com o total de <strong>234 membros ativos</strong>.</p>
+            
+            <div class="grid-5 membros-stats">
+                <div class="membro-item border-gold">
+                    <div class="num">78</div>
+                    <div class="label">Lobinhos</div>
+                    <small>6,5 a 10 anos (33,3%)</small>
+                </div>
+                <div class="membro-item border-green">
+                    <div class="num">53</div>
+                    <div class="label">Escoteiros</div>
+                    <small>11 a 14 anos (22,6%)</small>
+                </div>
+                <div class="membro-item border-red">
+                    <div class="num">13</div>
+                    <div class="label">Sênior</div>
+                    <small>15 a 17 anos (5,6%)</small>
+                </div>
+                <div class="membro-item border-blue">
+                    <div class="num">15</div>
+                    <div class="label">Pioneiro</div>
+                    <small>18 a 22 anos (6,4%)</small>
+                </div>
+                <div class="membro-item border-purple">
+                    <div class="num">75</div>
+                    <div class="label">Chefes / Adultos</div>
+                    <small>23+ anos (32,1%)</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 - Website do Projeto de Extensão Escoteiros 52º Henrique Castriciano</p>
+            <p><small>Desenvolvido estruturando dados analíticos de satisfação e impacto comunitário.</small></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
